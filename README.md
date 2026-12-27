@@ -1,6 +1,6 @@
 # Doby Tools
 
-Revit add-in for Revit 2022 to 2027. One ribbon tab, eleven tools.
+Revit add-in for Revit 2022 to 2027. One ribbon tab, twelve tools.
 
 ## [Download the installer](https://github.com/mahmoud-abd-elghani/doby-tools/releases/latest/download/DobyTools-Setup.exe)
 
@@ -28,6 +28,7 @@ to the person who gave you this link.
 | Schedules to Excel | One Excel file with a tab for each schedule |
 | Switch Revision | Moves revision clouds to another revision |
 | Quick Properties | Shows the parameters of the element under the cursor |
-| Select Similar in Link | Finds the same elements in a linked model |
+| Select Similar in Link | Finds the same elements in a linked model, to select, hide or isolate them |
+| Tab Colors | Colors the view tabs by project or by view type |
 
 © 2026 Doby Tools. All rights reserved.
