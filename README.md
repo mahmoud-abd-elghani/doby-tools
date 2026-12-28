@@ -22,7 +22,7 @@ to the person who gave you this link.
 | Duplicate Sheets | Copies sheets, and you choose what comes along |
 | Duplicate Views | Many copies of a view, named in order |
 | Quick Rename | Numbers and names sheets, views, levels, rooms and more |
-| Place Views | Arranges and numbers views on a sheet |
+| Place Views | Arranges and numbers views on a sheet, also all sections and callouts of a plan |
 | Number Views | Numbers the views that are on sheets already |
 | Point Coordinates | Numbered points with coordinates and a schedule |
 | Schedules to Excel | One Excel file with a tab for each schedule |
